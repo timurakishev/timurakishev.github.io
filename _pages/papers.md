@@ -9,7 +9,7 @@ My published papers and ongoing research projects
 
 ### [recent publications]
 
-1. Akishev, T., Choi, M., & Kadyrova, K. (2026). Kazakh corpus analysis: Opportunities and challenges with #LancsBox X. *Turkic Languages, 30*(2), xx–xx. **[Forthcoming, November 2026]**
+1. Akishev, T., Choi, M., & Kadyrova, K. (2026). Kazakh corpus analysis: Opportunities and challenges with #LancsBox X. *Turkic Languages, 30*(2), xx–xx. **[Forthcoming, December 2026]**
 
 2. Akishev, T. (2026). [Evaluating corpus interface usability for linguistic research: The case of the Kazakh National Corpus](https://www.skase.sk/Volumes/JTL61/11.pdf). *SKASE Journal of Theoretical Linguistics, 23*(1), 209–227.
 
