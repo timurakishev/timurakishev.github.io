@@ -3,15 +3,17 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: "TA"
+title: "Timur Akishev"
+masthead_title: "TA"
 name: "Timur Akishev"
 copyright: "Timur Akishev"
 email: "t.akishev@kimep.kz"
 url: "https://timurakishev.github.io"
 baseurl: ""
 
-description: >- # this means to ignore newlines until "baseurl:"
-  Personal academic website of Timur Akishev. Papers, teaching, and blog posts.
+description: >-
+  Dr. Timur Akishev, Assistant Professor of Linguistics at KIMEP University.
+  Research, publications, teaching materials, and linguistic software.
 
 github_username: timurakishev
 minimal_mistakes_skin: dark
