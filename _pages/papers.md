@@ -11,7 +11,7 @@ My published papers and ongoing research projects
 
 1. Akishev, T., Choi, M., & Kadyrova, K. (2026). [Kazakh corpus analysis: Opportunities and challenges with #LancsBox X](https://www.harrassowitz-verlag.de/Turkic_Languages_30_%282026%29_2/title_9298.ahtml). *Turkic Languages, 30*(2), 285–298.
 
-2. Akishev, T. (2026). [Evaluating corpus interface usability for linguistic research: The case of the Kazakh National Corpus](https://www.skase.sk/Volumes/JTL61/11.pdf). *SKASE Journal of Theoretical Linguistics, 23*(1), 209–227.
+2. Akishev, T. (2026). [Evaluating corpus interface usability for linguistic research: The case of the Kazakh National Corpus](https://www.skase.sk/Volumes/JTL61/11.pdf). *SKASE Journal of Theoretical Linguistics, 23*(1), 209–228.
 
 3. Akishev, T. (2026). [Loanword adaptation parameters in contact: The case of -ING Anglicisms in Russian](https://pressto.amu.edu.pl/index.php/linpo/article/view/52273). *Lingua Posnaniensis, 67*(2), 7–22.
 
