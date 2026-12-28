@@ -11,4 +11,6 @@ My interests include corpus linguistics📚, generative syntax🌳, phonetics�
 
 I put this website together to share my papers, projects, teaching materials, and occasional thoughts on things I find interesting.
 
+Here is a fairly recent copy of my CV.
+
 Feel free to reach out: t [dot] akishev [at] kimep [dot] kz
