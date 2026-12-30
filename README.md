@@ -7,8 +7,7 @@ Personal academic website of Timur Akishev, Assistant Professor in Linguistics a
 ## About
 
 This website contains information about my academic background, publications, teaching, and personal projects, including educational applications I've developed for my linguistics courses.
-
-It also features occasional blog posts and a personal gallery.
+It also features occasional blog posts.
 
 ## Built with
 
